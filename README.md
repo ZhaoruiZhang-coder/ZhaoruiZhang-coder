@@ -3,6 +3,7 @@
 ### An undergraduate student
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ZhaoruiZhang-coder&label=Profile views&color=0e75b6&style=flat" alt="ZhaoruiZhang-coder" /> </p>
+<img width="295" height="413" alt="1寸人像" src="https://github.com/user-attachments/assets/3916fa01-cf89-45d2-942f-aa6b4823ebf2" />
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ZhaoruiZhang-coder" alt="ZhaoruiZhang-coder" /></a> </p>
 
